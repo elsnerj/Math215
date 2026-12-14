@@ -34,7 +34,11 @@ After looking at the similarities and differences of street food preparation bas
 
 The red line in the graph is where I made my clusters. That means that I have found three pairs of countries that are similar based on these characteristics. I then can add this cluster label to the data so I can tell which counties are paired up. I then graphed the the clusters based on the cluster they are in.
 
-<img src = "images/newplot.png" width= "1000">
-<img src = "images/zoom.png" width = "500">
+<img src = "images/map_cluster.png" width= "1000">
+
+From this graph it is clear that the coral cluster (India and Thailand) are close together geographically. We also have Turkey and Lebanon in cluster 3 which are adjacent countries. Cluster 2, however is not geographically close together (USA and Nigeria).
+
+I would expect that countries geographically near each other would be more similar, and therefore in the same cluster. This not always true. We can see the US and Mexico are in different clusters and Egypt and Isreal are in different clusters even though they are adjacent countries.
+
 
 
