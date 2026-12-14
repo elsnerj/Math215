@@ -35,6 +35,6 @@ After looking at the similarities and differences of street food preparation bas
 The red line in the graph is where I made my clusters. That means that I have found three pairs of countries that are similar based on these characteristics. I then can add this cluster label to the data so I can tell which counties are paired up. I then graphed the the clusters based on the cluster they are in.
 
 <img src = "images/newplot.png" width= "1000">
-
+<img src = "images/zoom.png" width = "500">
 
 
