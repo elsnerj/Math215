@@ -1,5 +1,3 @@
-# Josie Elsner Math215 Final Project
-
 # Final Project Investigating Global Street Food 
 
 ### Street Food Background
