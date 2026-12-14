@@ -50,8 +50,7 @@ From the heat map, we can see that the similarity is not super strong. The stron
 
 **The most common preperation method of street food is grilling.** This is shown my a majority of countries having this as a main method of preperation. 
 
-**Similarities in price, preperation method, and vegetariansim is not geographically dependent.** This was seen by clusters not being formed near geographic locations.
-
+**Similarities in price, preparation method, and vegetarianism is not geographically dependent.** This was seen by clusters not being formed near geographic locations.
 
 **Similarities in ingredients is not super strong and differ from the previous clustering.** The most similar countries in terms of ingredients was Isreal and India which are not in a cluster together and are not geologically close either.
 
