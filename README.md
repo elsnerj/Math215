@@ -32,6 +32,8 @@ This graph makes it very obvious which methods are used the most in each country
 After looking at the similarities and differences of street food preparation based on the country I wanted to make groups of countries with similar street food based on the price, method, and use of meat or not. To do this I first had to reconfigure the data sets to show have the percent of dishes with each preparation method, the percent of vegetarian dishes, and the average price for each country. Then the data had to be normalized, so the columns of data would be on the same scale as each other. After that, I preformed a hierarchical clustering analysis. This is a machine learning method that groups similar data points into a tree diagram called a dendrogram. 
 <img src="images/dendogram.png"  width="800">
 
+The red line in the graph is where I made my clusters. That means that I have found three pairs of countries that are similar based on these characteristics. I then can add this cluster label to the data so I can tell which counties are paired up. I then graphed the the clusters based on the cluster they are in.
+<img src="images/map_cluster.png"  width="800">
 
 
 
