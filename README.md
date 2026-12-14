@@ -1,5 +1,4 @@
 # Josie Elsner Math215
 
-### Final Project Ideas
+### Final Project Investigating Global Street Food 
 
-Investigating Global Cuisines 
