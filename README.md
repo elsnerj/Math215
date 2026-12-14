@@ -43,7 +43,7 @@ From this graph it is clear that the coral colored cluster (India and Thailand) 
 After looking at the similarities between price, preparation method, and vegetarianism and getting unexpected results I then looked at the ingredients. To find the similarities between ingredients I first needed to get all of the ingredients for each country into a list of strings. I then used a method called Similarity Matrix from Multi-Label Data which would give me the similarity of each country's ingredients to every other countries ingredients. It does this by creating a binary matrix which says if a certain string is in a list or not. Then I created a similarity matrix which uses the cosine similarity method to give the similarities between lists. I then made this into a heatmap.
 <img src = "images/heatmap.png" width = "1000">
 
-From the heat map, we can see that the similarity is not super strong. The strongest similarity is between Isreal and India followed closely by Nigera and Isreal. I think that this analysis is is limited by some countries like Nigera, South Africa, Egypt, and Isreal all have way less ingredients than the other countries because they only have one dish in the dataset. In addition, some of the ingredients are put in differently even though they are similar, but I don't know how to fix that. Dispite these limitations, this is still intresting to look at and compare to the clustering. Many countries in the same cluster are not similar based on ingredients.
+From the heat map, we can see that the similarity is not super strong. The strongest similarity is between Israel and India followed closely by Nigeria  and Israel. I think that this analysis is is limited by some countries like Nigeria , South Africa, Egypt, and Israel all have way less ingredients than the other countries because they only have one dish in the dataset. In addition, some of the ingredients are put in differently even though they are similar, but I don't know how to fix that. Dispite these limitations, this is still intresting to look at and compare to the clustering. Many countries in the same cluster are not similar based on ingredients.
 
 ### Conclusions
 **Street food price does not depend on if the dish is vegetarian or not.** Even though the mean of non-vegetarian meal was higher, the statistics test I did showed it was not significant.
@@ -52,6 +52,6 @@ From the heat map, we can see that the similarity is not super strong. The stron
 
 **Similarities in price, preparation method, and vegetarianism is not geographically dependent.** This was seen by clusters not being formed near geographic locations.
 
-**Similarities in ingredients is not super strong and differ from the previous clustering.** The most similar countries in terms of ingredients was Isreal and India which are not in a cluster together and are not geologically close either.
+**Similarities in ingredients is not super strong and differ from the previous clustering.** The most similar countries in terms of ingredients was Israel and India which are not in a cluster together and are not geologically close either.
 
 If I had more time I would like to find another similar dataset that included more countries. I also would like to do a better geographical analysis and ingredient comparision by making similar ingredients equivilant.
