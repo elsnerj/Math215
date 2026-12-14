@@ -29,7 +29,8 @@ I then wanted to see how this method changed by country, because that could give
 This graph makes it very obvious which methods are used the most in each country. This chart is also very good for seeing the variation in the countries by noticing the different make ups of each bar. For example South Africa is the only country to use the Stewed method. Egypt is the only country that uses the boiling method. We can also see the large amount of countries that grill their street food dishes where 7 out of the 11 countries use that method. The next most common method is fried where 4 out of 11 countries use that method. It can also be determined that Japan uses the most variety of methods in street food as it uses 4 different methods.
 
 ### Which countries are similar based on price, method of preparation, and vegetarianism? 
-After looking at the similarities and differences of street food preparation based on the country I wanted to make groups of countries with similar street food based on the price, method, and use of meat or not. 
+After looking at the similarities and differences of street food preparation based on the country I wanted to make groups of countries with similar street food based on the price, method, and use of meat or not. To do this I first had to reconfigure the data sets to show have the percent of dishes with each preparation method, the percent of vegetarian dishes, and the average price for each country. Then the data had to be normalized, so the columns of data would be on the same scale as each other. After that, I preformed a hierarchical clustering analysis. This is a machine learning method that groups similar data points into a tree diagram called a dendrogram. 
+
 
 
 
