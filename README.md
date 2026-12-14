@@ -5,6 +5,7 @@
 ### Street Food Background
 Have you ever walked around a city and seen stalls and kiosks of people preparing and selling food? This is street food. Street food is generally ready to eat food or beverages prepared or sold on the street or in other similarly public places. Often this food is a traditional item to the area in which it is made and sold. Therefore, street food is a great look into the local culture of a country. To learn more about the significance of street food visit: https://pmc.ncbi.nlm.nih.gov/articles/PMC7916948/.
 
+### Project Data Source
 In this project, I am exploring a dataset of street food from 11 different countries. This data was collected by Hamidreza Naderbeygi to to explore global culinary diversity, model regional food trends, or build recommendation engines. Link to data:  https://www.kaggle.com/datasets/benjnb/global-street-food-dataset/data
 
 
