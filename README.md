@@ -3,9 +3,7 @@
 ### Final Project Investigating Global Street Food 
 
 ### Street Food Background
-Street food is a great look into the local culture of a country. Historically it was traditional foods prepared by ....
-
-
+Have you ever walked around a city and seen stalls and kiosks of people preparing and selling food? This is street food. Street food is generally ready to eat food or beverages prepared or sold on the street or in other similarly public places. Often this food is a traditional item to the area in which it is made and sold. Therefore, street food is a great look into the local culture of a country. To learn more about the significance of street food visit https://pmc.ncbi.nlm.nih.gov/articles/PMC7916948/.
 
 To investigate the street food of a a few countries I will be analyzing the 
 
