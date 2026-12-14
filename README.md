@@ -14,5 +14,5 @@ Link to data:  https://www.kaggle.com/datasets/benjnb/global-street-food-dataset
 One of the benefits of eating street food that it is usually less expensive than eating at restaurants. I wanted to see if you wanted to save money if you should go for vegetarian options. Because meat is generally expensive and requires additional considerations and preparation for street vendors, I would assume that it would be more expensive to have a non-vegetarian dish.
 
 To investigate this, I first got rid of the duplicate rows of data in my dataset. I then I sorted the data on the dishes by if it was vegetarian or not. I then found the mean price for the dishes that were vegetarian and non-vegetarian. 
-<img src="images/violin_plot_1.png"  width="400">
+<img src="images/violin_plot_1.png"  width="800">
 
