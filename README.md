@@ -26,6 +26,10 @@ After looking at the prices of dishes with and without meat, I then wanted to lo
 I then wanted to see how this method changed by country, because that could give a good insight into how the different cultures of countries affect how street food is prepared. To find this, I did a crosstab analysis of the countries and the cooking methods. This gave the precent of dishes prepared by each method for each country. 
 <img src="images/box_plot.png"  width="800">
 
+This graph makes it very obvious which methods are used the most in each country. This chart is also very good for seeing the variation in the countries by noticing the different make ups of each bar. For example South Africa is the only country to use the Stewed method. Egypt is the only country that uses the boiling method. We can also see the large amount of countries that grill their street food dishes where 7 out of the 11 countries use that method. The next most common method is fried where 4 out of 11 countries use that method. It can also be determined that Japan uses the most variety of methods in street food as it uses 4 different methods.
+
+
+
 
 
 
