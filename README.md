@@ -38,7 +38,13 @@ The red line in the graph is where I made my clusters. That means that I have fo
 
 From this graph it is clear that the coral cluster (India and Thailand) are close together geographically. We also have Turkey and Lebanon in cluster 3 which are adjacent countries. Cluster 2, however is not geographically close together (USA and Nigeria).
 
+
 I would expect that countries geographically near each other would be more similar, and therefore in the same cluster. This not always true. We can see the US and Mexico are in different clusters and Egypt and Isreal are in different clusters even though they are adjacent countries.
+
+
+### Which countries use similar ingredients in their street food dishes?
+After looking at the similarities between price, preparation method, and vegetarianism and getting unexpected results I then looked at the ingredients. To find the similarities between ingredients I first needed to get all of the ingredients for each country into a list of strings. I then used a method called Similarity Matrix from Multi-Label Data which would give me the similarity of each country's ingredients to every other countries ingredients. 
+
 
 
 
