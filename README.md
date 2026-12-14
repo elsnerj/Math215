@@ -16,4 +16,9 @@ One of the benefits of eating street food that it is usually less expensive than
 To investigate this, I first got rid of the duplicate rows of data in my dataset. I then I sorted the data on the dishes by if it was vegetarian or not. I then found the mean price for the dishes that were vegetarian and non-vegetarian. 
 <img src="images/violin_plot_1.png"  width="800">
 
-This is the  distribution of prices for the vegetarian and non-vegetarian dishes with the means denoted on the plot. The mean price of the non-vegetarian dish was higher than the vegetarian dishes; however, the larger range of data makes determining if these values are actually significantly different requires the use of statistics. 
+This is the  distribution of prices for the vegetarian and non-vegetarian dishes with the means denoted on the plot. The mean price of the non-vegetarian dish ($2.99) was higher than the vegetarian dishes ($2.64). However, the larger range of prices for the non-vegetarian dishes makes determining if these values are actually significantly different requires the use of statistics. 
+
+The test I used to determine this is called the Mann-Whitney U Test, and it essentially determines if one distribution of data is higher than the other. From this test, I found that there is actually no significant difference between price and if the dish is vegetarian. So even though the non-vegetarian dishes have a slightly larger mean (30 cents more), it is not significant enough to make a concrete conclusion. This was a surprising finding!
+
+### What is the most common preperation method and how does that change by country?
+After looking at the prices of dishes with and without meat, I then wanted to look at how dishes are prepared. Because, 
