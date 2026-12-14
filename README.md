@@ -16,3 +16,4 @@ One of the benefits of eating street food that it is usually less expensive than
 To investigate this, I first got rid of the duplicate rows of data in my dataset. I then I sorted the data on the dishes by if it was vegetarian or not. I then found the mean price for the dishes that were vegetarian and non-vegetarian. 
 <img src="images/violin_plot_1.png"  width="800">
 
+This is the  distribution of prices for the vegetarian and non-vegetarian dishes with the means denoted on the plot. The mean price of the non-vegetarian dish was higher than the vegetarian dishes; however, the larger range of data makes determining if these values are actually significantly different requires the use of statistics. 
