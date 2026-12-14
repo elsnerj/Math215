@@ -32,11 +32,11 @@ This graph makes it very obvious which methods are used the most in each country
 After looking at the similarities and differences of street food preparation based on the country I wanted to make groups of countries with similar street food based on the price, method, and use of meat or not. To do this I first had to reconfigure the data sets to show have the percent of dishes with each preparation method, the percent of vegetarian dishes, and the average price for each country. Then the data had to be normalized, so the columns of data would be on the same scale as each other. After that, I performed a hierarchical clustering analysis. This is a machine learning method that groups similar data points into a tree diagram called a dendrogram. 
 <img src="images/dendogram.png"  width="800">
 
-The red line in the graph is where I made my clusters. That means that I have found three pairs of countries that are similar based on these characteristics. I then can add this cluster label to the data so I can tell which counties are paired up. I then graphed the clusters based on the cluster they are in.
+The red line in the graph is where I made my clusters. That means that I have found three pairs of countries that are similar based on these characteristics. I then can add this cluster label to the data so I can tell which countries are paired up. I then graphed the clusters based on the cluster they are in.
 
 <img src = "images/map_cluster.png" width= "1000">
 
-From this graph it is clear that the coral colored cluster (India and Thailand) are close together geographically. We also have Turkey and Lebanon (dark blue) in cluster 3 which are adjacent countries. Cluster 2 (mint green), with the USA and Nigeria, however is not geographically close together. I would expect that countries geographically near each other would be more similar, and therefore in the same cluster. This not always true. We can see the US and Mexico are in different clusters and Egypt and Israel are in different clusters even though they are adjacent countries.
+From this graph it is clear that the coral colored cluster (India and Thailand) are close together geographically. We also have Turkey and Lebanon (dark blue) in cluster 3 which are adjacent countries. Cluster 2 (mint green), with the USA and Nigeria, however is not geographically close together. I would expect that countries geographically near each other would be more similar, and therefore in the same cluster. This is not always true. We can see the US and Mexico are in different clusters and Egypt and Israel are in different clusters even though they are adjacent countries.
 
 
 ### Which countries use similar ingredients in their street food dishes?
@@ -48,7 +48,7 @@ From the heat map, we can see that the similarity is not super strong. The stron
 ### Conclusions
 **Street food price does not depend on if the dish is vegetarian or not.** Even though the mean of non-vegetarian meal was higher, the statistics test I did showed it was not significant.
 
-**The most common preparation method of street food is grilling.** This is shown my a majority of countries having this as a main method of preparation. 
+**The most common preparation method of street food is grilling.** This is shown by a majority of countries having this as a main method of preparation. 
 
 **Similarities in price, preparation method, and vegetarianism is not geographically dependent.** This was seen by clusters not being formed near geographic locations.
 
