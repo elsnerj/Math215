@@ -54,4 +54,4 @@ From the heat map, we can see that the similarity is not super strong. The stron
 
 **Similarities in ingredients is not super strong and differ from the previous clustering.** The most similar countries in terms of ingredients was Israel and India which are not in a cluster together and are not geologically close either.
 
-If I had more time I would like to find another similar dataset that included more countries. I also would like to do a better geographical analysis and ingredient comparision by making similar ingredients equivilant.
+If I had more time I would like to find another similar dataset that included more countries. I also would like to do a better geographical analysis and ingredient comparsion by making similar ingredients equivalent.
