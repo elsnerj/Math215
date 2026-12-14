@@ -33,7 +33,7 @@ After looking at the similarities and differences of street food preparation bas
 <img src="images/dendogram.png"  width="800">
 
 The red line in the graph is where I made my clusters. That means that I have found three pairs of countries that are similar based on these characteristics. I then can add this cluster label to the data so I can tell which counties are paired up. I then graphed the the clusters based on the cluster they are in.
-</images/map_cluster.html>
+<img src = "/images/map_cluster.html">
 
 
 
